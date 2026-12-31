@@ -1,26 +1,26 @@
 @font-face {
   font-family: OpenSans-Regular;
-  src: url('../fonts/OpenSans-Regular.ttf');
+  src: url('https://cdn.jsdelivr.net/gh/ggeercy/jackbotz/OpenSans-Regular.ttf');
 }
 
 @font-face {
   font-family: OpenSans-Medium;
-  src: url('../fonts/OpenSans-Medium.ttf');
+  src: url('https://cdn.jsdelivr.net/gh/ggeercy/jackbotz/OpenSans-Medium.ttf');
 }
 
 @font-face {
   font-family: OpenSans-SemiBold;
-  src: url('../fonts/OpenSans-SemiBold.ttf');
+  src: url('https://cdn.jsdelivr.net/gh/ggeercy/jackbotz/OpenSans-SemiBold.ttf');
 }
 
 @font-face {
   font-family: OpenSans-Bold;
-  src: url('../fonts/OpenSans-Bold.ttf');
+  src: url('https://cdn.jsdelivr.net/gh/ggeercy/jackbotz/OpenSans-Bold.ttf');
 }
 
 @font-face {
   font-family: YesevaOne-Regular;
-  src: url('../fonts/YesevaOne-Regular.ttf');
+  src: url('https://cdn.jsdelivr.net/gh/ggeercy/jackbotz/YesevaOne-Regular.ttf');
 }
 
 :root {
